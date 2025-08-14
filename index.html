@@ -1,0 +1,27 @@
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="todo-container">
+    <div class="header">
+      <h2>My To-Do List</h2>
+      <span id="themeToggle" title="Toggle Theme">🌙</span>
+    </div>
+    <div class="add-row">
+      <input type="text" id="taskInput" placeholder="Enter new task" />
+      <button id="addBtn">Add</button>
+    </div>
+    <div id="statusBar">
+      <span id="totalCount">Total: 0</span>
+      <span id="completedCount">Completed: 0</span>
+      <span id="pendingCount">Pending: 0</span>
+    </div>
+    <ul id="taskList"></ul>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.43.4/dist/umd/supabase.min.js"></script>
+   <script type="module" src="script.js"></script>
+</body>
+</html>                                                                       
